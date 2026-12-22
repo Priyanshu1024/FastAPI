@@ -1,0 +1,60 @@
+{
+    "students": [
+        {
+            "id": 7,
+            "name": "Vikash Yadav",
+            "age": 23,
+            "course": "Java",
+            "marks": 59,
+            "city": "Lucknow",
+            "active": false
+        },
+        {
+            "id": 8,
+            "name": "Anjali",
+            "age": 21,
+            "course": "Python",
+            "marks": 81,
+            "city": "Delhi",
+            "active": true
+        },
+        {
+            "id": 9,
+            "name": "Rohit Das",
+            "age": 19,
+            "course": "JavaScript",
+            "marks": 73,
+            "city": "Kolkata",
+            "active": true
+        },
+        {
+            "id": 10,
+            "name": "Pooja Mishra",
+            "age": 22,
+            "course": "Java",
+            "marks": 90,
+            "city": "Patna",
+            "active": true
+        },
+        {
+            "name": "Aman Khan",
+            "age": 12,
+            "marks": 23,
+            "course": "python",
+            "id": 12,
+            "city": "Patna",
+            "active": true,
+            "grade": "C"
+        },
+        {
+            "name": "Priyanshu Singh",
+            "age": 15,
+            "marks": 100,
+            "course": "python",
+            "id": 14,
+            "city": "begusarai",
+            "active": true,
+            "grade": "A+"
+        }
+    ]
+}
